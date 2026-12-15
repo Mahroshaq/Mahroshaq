@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Mahroshaq 👋
 
-<!--
-**Mahroshaq/Mahroshaq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Quality Assurance Engineer | Manual QA | Web & Mobile Testing**
 
-Here are some ideas to get you started:
+I focus on validating business workflows, identifying defects and improving software quality through structured manual testing. My experience spans POS, ERP, hospitality, accounting, healthcare and eCommerce applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core skills
+- Functional, regression, exploratory, integration and end-to-end testing
+- Test cases, scenarios, checklists and defect documentation
+- UI/UX, responsive and website testing
+- Requirements analysis, fix verification, SDLC and STLC
+
+## Tools & technologies
+Orbix · Chrome DevTools · Shopify · WordPress · Postman (learning) · HTML/CSS and Python (basic)
+
+## QA portfolio
+[Explore independent QA case studies](portfolio/README.md) — sample test cases, defect reports and regression coverage across business applications. These are illustrative examples, not confidential employer deliverables or executed test results.
+
+## Education
+BS Software Engineering (2020–2024)
+
+[LinkedIn](https://www.linkedin.com/in/mahroshaq-ihsan-597674413/)
